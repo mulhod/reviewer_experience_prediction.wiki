@@ -13,11 +13,11 @@ After this command completes, you will have a new directory in the current direc
 
 Let's say that you create a new file (or edit an existing one), for example you create a file called CHANGELOG in the main folder. Any edits you make locally will stay that way until you decide you're ready to "push" your changes to the remote repository. First, however, you must add your edited files to a "staging" area and then "commit" them as changes. You would run the following command for the changed files (from within the project directory, so make sure you're ```cd```'ed into it):
 
-`git add README CHANGELOG`
+`git add CHANGELOG`
 
 Running the command ```git status``` afterward will show you which files have been added to the staging area, ready to be committed. To commit the changes, run the following command:
 
-`git commit -m "Edited READEME; created new file to keep track of changes"`
+`git commit -m "Created new file to keep track of changes"`
 
 Provide a description between the quotes since this message will be attached to this particular commit, i.e., the "state" of the project at the point you made the commit.
 
