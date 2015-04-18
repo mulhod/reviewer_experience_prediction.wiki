@@ -2,7 +2,7 @@
 
 ## In order to edit the project, i.e., by implementing a feature, use the Git workflow outlined below
 
-First, make sure that Git is installed. You can download a GUI-based application for Windows [here](http://git-scm.com/download/win) and a version for OSX can be found [here](https://mac.github.com/).
+First, make sure that Git is installed. (If you ran the setup_conda.sh script and are going to be doing everything through lemur.montclair.edu, then you can just use the git installation that I referred you to in an earlier email, i.e., there will be no need to download and install git on your local computer. But, of course, you can always do that, too, if you wish. You can have multiple clones of a repository in different places.) You can download a GUI-based application for Windows [here](http://git-scm.com/download/win) and a version for OSX can be found [here](https://mac.github.com/).
 Both versions include GUIs and, thus, I can't help you with specifics about how to use them. However, they may also include a command-line interface, in which case much of what I present below will be usable. However, the command names will probably closely correspond to functionalities within the GUI interface, so you might still get something useful from the descriptions.
 
 Second, you will want to clone the project into a local space on your computer. In the terminal, ``cd`` into the directory you wish to install the folder and then run the following command:
