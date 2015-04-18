@@ -25,7 +25,7 @@ Now, your changes have been committed and your local repository clone is ahead o
 
 `git push`
 
-If you're doing this for the first time, git will complain that you do have an upstream repository set and it will suggest a command for you to run instead. This is git's way of telling you that it does not necessarily know where you want to push your changes to. So, you will have to run the following command the first time:
+If you're doing this for the first time, git will complain that you do not have an upstream repository set and it will suggest a command for you to run instead. This is git's way of telling you that it does not necessarily know where you want to push your changes. So, you will have to run the following command the first time:
 
 `git push --set-upstream origin master`
 
