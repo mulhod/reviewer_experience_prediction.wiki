@@ -7,7 +7,7 @@ Both versions include GUIs and, thus, I can't help you with specifics about how 
 
 Second, you will want to clone the project into a local space on your computer. In the terminal, ``cd`` into the directory you wish to install the folder and then run the following command:
 
-`git clone https://github.com/mulhod/false_review_detection.git`
+`git clone https://github.com/mulhod/reviewer_experience_prediction.git`
 
 After this command completes, you will have a new directory in the current directory named "false_review_detection". This directory will be accessible like any other folder on your computer.
 
