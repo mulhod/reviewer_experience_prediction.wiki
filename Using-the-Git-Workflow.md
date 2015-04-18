@@ -11,7 +11,7 @@ Second, you will want to clone the project into a local space on your computer. 
 
 After this command completes, you will have a new directory in the current directory named "reviewer_experience_prediction". This directory will be accessible like any other folder on your computer.
 
-Let's say that you edit a file, for example the README file in the main folder, and you create a file called CHANGELOG in the main folder. Any edits you make locally will stay that way until you decide you're ready to "push" your changes to the remote repository. First, however, you must add your edited files to a "staging" area and then "commit" them as changes. You would run the following command for the changed files (from within the project directory, so make sure you're ```cd```'ed into it):
+Let's say that you create a new file (or edit an existing one), for example you create a file called CHANGELOG in the main folder. Any edits you make locally will stay that way until you decide you're ready to "push" your changes to the remote repository. First, however, you must add your edited files to a "staging" area and then "commit" them as changes. You would run the following command for the changed files (from within the project directory, so make sure you're ```cd```'ed into it):
 
 `git add README CHANGELOG`
 
